@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EnthalpyQ — Beneath the surface</title>
+  <meta name="description" content="EnthalpyQ develops enthalpic quantum sensors for the enthalpimetric analysis of ocean ecosystems — measuring the enthalpy change of reactions in seawater to track the chemistry beneath the surface.">
+  <link rel="canonical" href="https://www.enthalpyq.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="EnthalpyQ — Beneath the surface">
+  <meta property="og:description" content="EnthalpyQ develops enthalpic quantum sensors for the enthalpimetric analysis of ocean ecosystems — measuring the enthalpy change of reactions in seawater to track the chemistry beneath the surface.">
+  <meta property="og:url" content="https://www.enthalpyq.com/">
+  <meta property="og:image" content="https://www.enthalpyq.com/Aqua%20Light%20Beneath%20the%20Surface.png">
+  <meta name="theme-color" content="#0B2422">
+  <link rel="icon" type="image/png" href="Enthalpic%20logo_color.png">
+  <link rel="preload" href="fonts/poppins-300-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/poppins-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a href="#top" class="brand brand--header" id="header-brand" aria-label="EnthalpyQ — back to surface">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1005 250" role="img" aria-label="EnthalpyQ">
+        <path fill-rule="evenodd" d="M8 241L124 8L240 241Z M45 220L112 86L179 220Z"/>
+        <text x="287" y="184" font-family="Poppins, sans-serif" font-weight="400" font-size="137" letter-spacing="-2">EnthalpyQ</text>
+      </svg>
+    </a>
+    <div class="depth" aria-live="off"><span class="depth-num" id="depth-num">0</span><span class="depth-unit">m</span></div>
+  </header>
+
+  <!-- Two-screen scroll-driven dive: animated Ocean -> Aqua Light Beneath the Surface -->
+  <main>
+    <div class="dive-track" id="dive-track">
+      <div class="dive-stage" id="dive-stage">
+
+        <!-- Screen 1: animated Ocean -->
+        <div class="layer layer-ocean" aria-hidden="true">
+          <video id="ocean-video" autoplay muted loop playsinline preload="auto"
+                 poster="Aqua%20Light%20Beneath%20the%20Surface.png">
+            <source src="assets/ocean.mp4" type="video/mp4">
+          </video>
+          <div class="caustics"></div>
+        </div>
+
+        <!-- Depth wash during descent -->
+        <div class="depth-wash" aria-hidden="true"></div>
+        <div class="surface-band" aria-hidden="true"></div>
+        <div class="color-grade" aria-hidden="true"></div>
+        <div class="photographic-mask" aria-hidden="true"></div>
+
+        <!-- Screen 2: still water, Aqua Light Beneath the Surface -->
+        <div class="layer layer-still" aria-hidden="true">
+          <img src="Aqua%20Light%20Beneath%20the%20Surface.png" alt="Aqua light beneath the surface">
+          <div class="still-shimmer"></div>
+        </div>
+
+        <!-- Overlay UI -->
+        <div class="stage-ui">
+          <h1 class="sr-only">EnthalpyQ</h1>
+          <p class="landing-tagline">The Fitness Monitor for the Living Ocean</p>
+
+          <div class="cue" id="scroll-cue">
+            <span>Scroll to dive</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15m-6-6 6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+
+          <div class="closing" id="closing">
+            <p class="closing-eyebrow">EnthalpyQ · Beneath the surface</p>
+            <p class="closing-copy">Enthalpic quantum sensors for the enthalpimetric analysis of ocean ecosystems — measuring the enthalpy change of reactions in seawater to track the chemistry beneath the surface.</p>
+            <div class="closing-actions">
+              <a href="#top" class="back-top">Return to surface <span aria-hidden="true">↑</span></a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+</body>
+</html>
